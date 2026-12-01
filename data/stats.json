@@ -1,11 +1,11 @@
 {
- "repos": 45,
- "stars_total": 2665,
+ "repos": 46,
+ "stars_total": 2678,
  "stars": {
   "MCDFsteve/Amadeus-R": 35,
   "MCDFsteve/Boat": 0,
   "MCDFsteve/Dlanor": 0,
-  "MCDFsteve/Enji": 137,
+  "MCDFsteve/Enji": 142,
   "MCDFsteve/enji-plugins": 1,
   "MCDFsteve/flutter_steamworks": 2,
   "MCDFsteve/FnipaPlay": 27,
@@ -18,17 +18,17 @@
   "MCDFsteve/mcdev_income": 18,
   "MCDFsteve/MCDFsteve": 0,
   "MCDFsteve/NipaPlay": 171,
-  "MCDFsteve/oreui_flutter": 8,
+  "MCDFsteve/oreui_flutter": 9,
   "MCDFsteve/SoraNoUta-SakiEngine": 0,
   "MCDFsteve/transition_fix": 2,
   "MCDFsteve/Word-docx-PNG-pdf-": 1,
   "MCDFsteve/Zero-s-Time": 2,
-  "AimesSoft/NipaPlay-Reload": 1894,
+  "AimesSoft/NipaPlay-Reload": 1897,
   "AimesSoft/SakiEngine": 72,
   "AimesSoft/NipaPlay-OfficialWebUrl": 2,
   "AimesSoft/homebrew-nipaplay-reload": 0,
-  "AimesSoft/MisuzuMusic": 99,
-  "AimesSoft/MisaRin": 27,
+  "AimesSoft/MisuzuMusic": 100,
+  "AimesSoft/MisaRin": 28,
   "AimesSoft/RikaBot": 4,
   "AimesSoft/Nipaplay-plugins": 1,
   "AimesSoft/liberika": 46,
@@ -40,23 +40,24 @@
   "AimesSoft/liberika-swift": 0,
   "AimesSoft/flutter-cross-toolchain": 0,
   "AimesSoft/Kana": 1,
-  "AimesSoft/Erika": 4,
+  "AimesSoft/Erika": 5,
   "AimesSoft/RustSend": 9,
   "AimesSoft/erika_plugins": 0,
   "AimesSoft/aimes-report": 0,
   "AimesSoft/rika_plugins": 0,
   "AimesSoft/research-discussions": 0,
-  "AimesSoft/Faux": 2
+  "AimesSoft/Faux": 2,
+  "AimesSoft/SakiEngine2": 1
  },
  "languages": {
-  "Dart": 29248285,
-  "Rust": 28877508,
-  "C++": 2875531,
-  "Swift": 2351742,
-  "JavaScript": 2258881,
-  "Python": 1691550,
-  "Kotlin": 1258800,
-  "C": 975488,
+  "Rust": 34026736,
+  "Dart": 29558791,
+  "C++": 2953987,
+  "Swift": 2427379,
+  "JavaScript": 2302155,
+  "Python": 1699109,
+  "Kotlin": 1272280,
+  "C": 977482,
   "Lean": 743115,
   "PHP": 232928,
   "TypeScript": 148753,
@@ -76,8 +77,8 @@
   "GDB": 175
  },
  "since": "2020-09-20",
- "followers": 101,
- "contributions": 5555,
+ "followers": 103,
+ "contributions": 5611,
  "first_day": "2025-11-30",
  "weeks": [
   [
@@ -550,7 +551,8 @@
   ],
   [
    14,
-   69
+   77,
+   48
   ]
  ]
 }
