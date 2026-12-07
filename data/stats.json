@@ -1,13 +1,13 @@
 {
  "repos": 48,
- "stars_total": 2704,
+ "stars_total": 2713,
  "stars": {
   "MCDFsteve/Amadeus-R": 35,
   "MCDFsteve/Boat": 0,
   "MCDFsteve/Dlanor": 0,
-  "MCDFsteve/Enji": 148,
+  "MCDFsteve/Enji": 149,
   "MCDFsteve/enji-plugins": 1,
-  "MCDFsteve/evihcra-bern": 1,
+  "MCDFsteve/evihcra-bern": 3,
   "MCDFsteve/flutter_steamworks": 2,
   "MCDFsteve/FnipaPlay": 27,
   "MCDFsteve/JitunoArmorStand4.0": 0,
@@ -24,7 +24,7 @@
   "MCDFsteve/transition_fix": 2,
   "MCDFsteve/Word-docx-PNG-pdf-": 1,
   "MCDFsteve/Zero-s-Time": 2,
-  "AimesSoft/NipaPlay-Reload": 1910,
+  "AimesSoft/NipaPlay-Reload": 1913,
   "AimesSoft/SakiEngine": 72,
   "AimesSoft/NipaPlay-OfficialWebUrl": 2,
   "AimesSoft/homebrew-nipaplay-reload": 0,
@@ -36,7 +36,7 @@
   "AimesSoft/aimes-soft-site": 0,
   "AimesSoft/nipa-agent": 0,
   "AimesSoft/nipaserver": 1,
-  "AimesSoft/Bern": 28,
+  "AimesSoft/Bern": 29,
   "AimesSoft/erika-web-concepts": 2,
   "AimesSoft/liberika-swift": 0,
   "AimesSoft/flutter-cross-toolchain": 0,
@@ -49,17 +49,17 @@
   "AimesSoft/research-discussions": 0,
   "AimesSoft/Faux": 2,
   "AimesSoft/SakiEngine2": 1,
-  "AimesSoft/MisaRin2": 2
+  "AimesSoft/MisaRin2": 4
  },
  "languages": {
-  "Rust": 43019921,
+  "Rust": 45602491,
   "Dart": 29589164,
-  "C++": 3336436,
-  "Swift": 2840474,
-  "JavaScript": 2606442,
-  "Python": 1710893,
-  "Kotlin": 1531181,
-  "C": 977676,
+  "C++": 3505662,
+  "Swift": 2909402,
+  "JavaScript": 2702491,
+  "Python": 1737814,
+  "Kotlin": 1563669,
+  "C": 1102927,
   "Lean": 824962,
   "PHP": 232928,
   "TypeScript": 148967,
@@ -67,11 +67,10 @@
   "Ruby": 102409,
   "Java": 70920,
   "Objective-C": 47067,
-  "FLUX": 35712,
+  "FLUX": 35565,
   "Assembly": 22594,
   "LLVM": 20310,
   "TeX": 13875,
-  "Tree-sitter Query": 5926,
   "Lua": 3778,
   "QMake": 1467,
   "C#": 1090,
@@ -80,7 +79,7 @@
  },
  "since": "2020-09-20",
  "followers": 104,
- "contributions": 5716,
+ "contributions": 5510,
  "first_day": "2025-12-07",
  "weeks": [
   [
@@ -552,7 +551,8 @@
    25
   ],
   [
-   18
+   29,
+   17
   ]
  ]
 }
