@@ -1,11 +1,11 @@
 {
- "repos": 48,
- "stars_total": 2719,
+ "repos": 49,
+ "stars_total": 2720,
  "stars": {
   "MCDFsteve/Amadeus-R": 35,
   "MCDFsteve/Boat": 0,
   "MCDFsteve/Dlanor": 0,
-  "MCDFsteve/Enji": 152,
+  "MCDFsteve/Enji": 153,
   "MCDFsteve/enji-plugins": 1,
   "MCDFsteve/evihcra-bern": 3,
   "MCDFsteve/flutter_steamworks": 2,
@@ -49,19 +49,21 @@
   "AimesSoft/research-discussions": 0,
   "AimesSoft/Faux": 2,
   "AimesSoft/SakiEngine2": 1,
-  "AimesSoft/MisaRin2": 4
+  "AimesSoft/MisaRin2": 4,
+  "AimesSoft/misarin2_plugin": 0
  },
  "languages": {
-  "Rust": 45806853,
-  "Dart": 29589164,
-  "C++": 3532420,
-  "Swift": 2912376,
-  "JavaScript": 2703900,
-  "Python": 1737814,
-  "Kotlin": 1567350,
-  "C": 1102927,
+  "Rust": 46582933,
+  "Dart": 29613837,
+  "C++": 3545244,
+  "Swift": 2924775,
+  "JavaScript": 2728655,
+  "Python": 1741339,
+  "Kotlin": 1575598,
+  "C": 1118329,
   "Lean": 824962,
   "PHP": 232928,
+  "ArkTS": 177465,
   "TypeScript": 148967,
   "Svelte": 128155,
   "Ruby": 102409,
@@ -79,7 +81,7 @@
  },
  "since": "2020-09-20",
  "followers": 104,
- "contributions": 5536,
+ "contributions": 5585,
  "first_day": "2025-12-07",
  "weeks": [
   [
@@ -553,7 +555,8 @@
   [
    29,
    22,
-   21
+   31,
+   39
   ]
  ]
 }
