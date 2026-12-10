@@ -1,11 +1,11 @@
 {
  "repos": 49,
- "stars_total": 2720,
+ "stars_total": 2718,
  "stars": {
   "MCDFsteve/Amadeus-R": 35,
   "MCDFsteve/Boat": 0,
   "MCDFsteve/Dlanor": 0,
-  "MCDFsteve/Enji": 153,
+  "MCDFsteve/Enji": 154,
   "MCDFsteve/enji-plugins": 1,
   "MCDFsteve/evihcra-bern": 3,
   "MCDFsteve/flutter_steamworks": 2,
@@ -24,7 +24,7 @@
   "MCDFsteve/transition_fix": 2,
   "MCDFsteve/Word-docx-PNG-pdf-": 1,
   "MCDFsteve/Zero-s-Time": 2,
-  "AimesSoft/NipaPlay-Reload": 1916,
+  "AimesSoft/NipaPlay-Reload": 1913,
   "AimesSoft/SakiEngine": 72,
   "AimesSoft/NipaPlay-OfficialWebUrl": 2,
   "AimesSoft/homebrew-nipaplay-reload": 0,
@@ -53,13 +53,13 @@
   "AimesSoft/misarin2_plugin": 0
  },
  "languages": {
-  "Rust": 46582933,
-  "Dart": 29613837,
-  "C++": 3545244,
-  "Swift": 2924775,
-  "JavaScript": 2728655,
-  "Python": 1741339,
-  "Kotlin": 1575598,
+  "Rust": 47025764,
+  "Dart": 29628053,
+  "C++": 3547050,
+  "Swift": 2938821,
+  "JavaScript": 2746875,
+  "Python": 1744845,
+  "Kotlin": 1577194,
   "C": 1118329,
   "Lean": 824962,
   "PHP": 232928,
@@ -81,7 +81,7 @@
  },
  "since": "2020-09-20",
  "followers": 104,
- "contributions": 5585,
+ "contributions": 5616,
  "first_day": "2025-12-07",
  "weeks": [
   [
@@ -556,7 +556,8 @@
    29,
    22,
    31,
-   39
+   45,
+   25
   ]
  ]
 }
