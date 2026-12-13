@@ -1,11 +1,11 @@
 {
  "repos": 49,
- "stars_total": 2730,
+ "stars_total": 2738,
  "stars": {
   "MCDFsteve/Amadeus-R": 35,
   "MCDFsteve/Boat": 0,
   "MCDFsteve/Dlanor": 0,
-  "MCDFsteve/Enji": 156,
+  "MCDFsteve/Enji": 161,
   "MCDFsteve/enji-plugins": 1,
   "MCDFsteve/evihcra-bern": 4,
   "MCDFsteve/flutter_steamworks": 2,
@@ -32,16 +32,16 @@
   "AimesSoft/MisaRin": 29,
   "AimesSoft/RikaBot": 4,
   "AimesSoft/Nipaplay-plugins": 1,
-  "AimesSoft/liberika": 47,
+  "AimesSoft/liberika": 48,
   "AimesSoft/aimes-soft-site": 0,
   "AimesSoft/nipa-agent": 0,
   "AimesSoft/nipaserver": 1,
-  "AimesSoft/Bern": 29,
+  "AimesSoft/Bern": 30,
   "AimesSoft/erika-web-concepts": 2,
   "AimesSoft/liberika-swift": 0,
   "AimesSoft/flutter-cross-toolchain": 0,
   "AimesSoft/Kana": 2,
-  "AimesSoft/Erika": 6,
+  "AimesSoft/Erika": 7,
   "AimesSoft/RustSend": 9,
   "AimesSoft/erika_plugins": 0,
   "AimesSoft/aimes-report": 0,
@@ -53,13 +53,13 @@
   "AimesSoft/misarin2_plugin": 0
  },
  "languages": {
-  "Rust": 49117944,
+  "Rust": 49938905,
   "Dart": 29711989,
-  "C++": 3606957,
-  "Swift": 3001415,
-  "JavaScript": 2798859,
-  "Python": 1995797,
-  "Kotlin": 1629819,
+  "C++": 3681792,
+  "Swift": 3070727,
+  "JavaScript": 2840145,
+  "Python": 2005181,
+  "Kotlin": 1684568,
   "C": 1125719,
   "Lean": 1034128,
   "PHP": 232928,
@@ -81,18 +81,9 @@
  },
  "since": "2020-09-20",
  "followers": 105,
- "contributions": 5656,
- "first_day": "2025-12-07",
+ "contributions": 5696,
+ "first_day": "2025-12-14",
  "weeks": [
-  [
-   36,
-   28,
-   29,
-   40,
-   13,
-   9,
-   13
-  ],
   [
    22,
    3,
@@ -557,9 +548,12 @@
    22,
    31,
    45,
-   25,
+   26,
    18,
    22
+  ],
+  [
+   39
   ]
  ]
 }
