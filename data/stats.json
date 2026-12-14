@@ -1,11 +1,11 @@
 {
  "repos": 49,
- "stars_total": 2738,
+ "stars_total": 2750,
  "stars": {
   "MCDFsteve/Amadeus-R": 35,
   "MCDFsteve/Boat": 0,
   "MCDFsteve/Dlanor": 0,
-  "MCDFsteve/Enji": 161,
+  "MCDFsteve/Enji": 165,
   "MCDFsteve/enji-plugins": 1,
   "MCDFsteve/evihcra-bern": 4,
   "MCDFsteve/flutter_steamworks": 2,
@@ -24,25 +24,25 @@
   "MCDFsteve/transition_fix": 2,
   "MCDFsteve/Word-docx-PNG-pdf-": 1,
   "MCDFsteve/Zero-s-Time": 2,
-  "AimesSoft/NipaPlay-Reload": 1918,
+  "AimesSoft/NipaPlay-Reload": 1921,
   "AimesSoft/SakiEngine": 72,
   "AimesSoft/NipaPlay-OfficialWebUrl": 2,
   "AimesSoft/homebrew-nipaplay-reload": 0,
-  "AimesSoft/MisuzuMusic": 100,
-  "AimesSoft/MisaRin": 29,
+  "AimesSoft/MisuzuMusic": 99,
+  "AimesSoft/MisaRin": 30,
   "AimesSoft/RikaBot": 4,
   "AimesSoft/Nipaplay-plugins": 1,
-  "AimesSoft/liberika": 48,
+  "AimesSoft/liberika": 49,
   "AimesSoft/aimes-soft-site": 0,
   "AimesSoft/nipa-agent": 0,
   "AimesSoft/nipaserver": 1,
-  "AimesSoft/Bern": 30,
+  "AimesSoft/Bern": 31,
   "AimesSoft/erika-web-concepts": 2,
   "AimesSoft/liberika-swift": 0,
   "AimesSoft/flutter-cross-toolchain": 0,
   "AimesSoft/Kana": 2,
-  "AimesSoft/Erika": 7,
-  "AimesSoft/RustSend": 9,
+  "AimesSoft/Erika": 8,
+  "AimesSoft/RustSend": 11,
   "AimesSoft/erika_plugins": 0,
   "AimesSoft/aimes-report": 0,
   "AimesSoft/rika_plugins": 0,
@@ -53,14 +53,14 @@
   "AimesSoft/misarin2_plugin": 0
  },
  "languages": {
-  "Rust": 49938905,
-  "Dart": 29711989,
-  "C++": 3681792,
-  "Swift": 3070727,
-  "JavaScript": 2840145,
-  "Python": 2005181,
-  "Kotlin": 1684568,
-  "C": 1125719,
+  "Rust": 51157193,
+  "Dart": 29720978,
+  "C++": 3968462,
+  "Swift": 3151753,
+  "JavaScript": 2939492,
+  "Python": 1999086,
+  "Kotlin": 1711138,
+  "C": 1129672,
   "Lean": 1034128,
   "PHP": 232928,
   "ArkTS": 177725,
@@ -80,8 +80,8 @@
   "GDB": 175
  },
  "since": "2020-09-20",
- "followers": 105,
- "contributions": 5696,
+ "followers": 104,
+ "contributions": 5595,
  "first_day": "2025-12-14",
  "weeks": [
   [
@@ -553,7 +553,8 @@
    22
   ],
   [
-   39
+   49,
+   57
   ]
  ]
 }
