@@ -1,6 +1,6 @@
 {
  "repos": 49,
- "stars_total": 2754,
+ "stars_total": 2756,
  "stars": {
   "MCDFsteve/Amadeus-R": 35,
   "MCDFsteve/Boat": 0,
@@ -36,7 +36,7 @@
   "AimesSoft/aimes-soft-site": 0,
   "AimesSoft/nipa-agent": 0,
   "AimesSoft/nipaserver": 1,
-  "AimesSoft/Bern": 31,
+  "AimesSoft/Bern": 33,
   "AimesSoft/erika-web-concepts": 2,
   "AimesSoft/liberika-swift": 0,
   "AimesSoft/flutter-cross-toolchain": 0,
@@ -53,11 +53,11 @@
   "AimesSoft/misarin2_plugin": 0
  },
  "languages": {
-  "Rust": 52149269,
+  "Rust": 53033735,
   "Dart": 29720978,
-  "C++": 4039159,
-  "Swift": 3156675,
-  "JavaScript": 2941728,
+  "C++": 4115642,
+  "Swift": 3164065,
+  "JavaScript": 2946111,
   "Python": 1999086,
   "Kotlin": 1713221,
   "C": 1129672,
@@ -81,7 +81,7 @@
  },
  "since": "2020-09-20",
  "followers": 104,
- "contributions": 5634,
+ "contributions": 5674,
  "first_day": "2025-12-14",
  "weeks": [
   [
@@ -555,7 +555,8 @@
   [
    49,
    57,
-   39
+   39,
+   40
   ]
  ]
 }
