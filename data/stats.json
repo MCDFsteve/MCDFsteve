@@ -1,10 +1,10 @@
 {
- "repos": 50,
- "stars_total": 2781,
+ "repos": 49,
+ "stars_total": 2784,
  "stars": {
   "MCDFsteve/Amadeus-R": 35,
   "MCDFsteve/Boat": 0,
-  "MCDFsteve/Enji": 180,
+  "MCDFsteve/Enji": 181,
   "MCDFsteve/enji-plugins": 1,
   "MCDFsteve/evihcra-bern": 4,
   "MCDFsteve/flutter_steamworks": 2,
@@ -23,11 +23,11 @@
   "MCDFsteve/transition_fix": 2,
   "MCDFsteve/Word-docx-PNG-pdf-": 1,
   "MCDFsteve/Zero-s-Time": 2,
-  "AimesSoft/NipaPlay-Reload": 1933,
+  "AimesSoft/NipaPlay-Reload": 1934,
   "AimesSoft/SakiEngine": 71,
   "AimesSoft/NipaPlay-OfficialWebUrl": 2,
   "AimesSoft/homebrew-nipaplay-reload": 0,
-  "AimesSoft/MisuzuMusic": 99,
+  "AimesSoft/MisuzuMusic": 100,
   "AimesSoft/MisaRin": 30,
   "AimesSoft/RikaBot": 4,
   "AimesSoft/Nipaplay-plugins": 1,
@@ -39,7 +39,6 @@
   "AimesSoft/erika-web-concepts": 2,
   "AimesSoft/liberika-swift": 0,
   "AimesSoft/flutter-cross-toolchain": 0,
-  "AimesSoft/Kana": 2,
   "AimesSoft/Erika": 8,
   "AimesSoft/RustSend": 12,
   "AimesSoft/erika_plugins": 0,
@@ -48,28 +47,28 @@
   "AimesSoft/research-discussions": 0,
   "AimesSoft/Faux": 3,
   "AimesSoft/Dlanor": 1,
-  "AimesSoft/SakiEngine2": 1,
-  "AimesSoft/MisaRin2": 4,
+  "AimesSoft/SakiEngine2": 2,
+  "AimesSoft/MisaRin2": 5,
   "AimesSoft/misarin2_plugin": 0,
   "AimesSoft/plugin-mirror": 0
  },
  "languages": {
-  "Rust": 59253274,
-  "Dart": 29720978,
-  "C++": 5610512,
-  "Swift": 3314738,
-  "JavaScript": 3145623,
+  "Rust": 59991273,
+  "Dart": 29427876,
+  "C++": 5662127,
+  "Swift": 3290890,
+  "JavaScript": 3160715,
   "Python": 1999086,
-  "Kotlin": 1764580,
-  "C": 1130568,
+  "Kotlin": 1772711,
+  "C": 1128574,
   "Lean": 1034128,
   "PHP": 232928,
   "ArkTS": 177725,
   "TypeScript": 148967,
   "Svelte": 128155,
-  "Ruby": 102408,
-  "Java": 70920,
-  "Objective-C": 55976,
+  "Ruby": 95594,
+  "Java": 56538,
+  "Objective-C": 55938,
   "QML": 52278,
   "FLUX": 35565,
   "Assembly": 22594,
@@ -83,7 +82,7 @@
  },
  "since": "2020-09-20",
  "followers": 104,
- "contributions": 5875,
+ "contributions": 5924,
  "first_day": "2025-12-21",
  "weeks": [
   [
@@ -407,8 +406,8 @@
    6,
    6,
    6,
-   18,
-   8
+   17,
+   7
   ],
   [
    4,
@@ -556,7 +555,8 @@
   ],
   [
    30,
-   12
+   38,
+   25
   ]
  ]
 }
