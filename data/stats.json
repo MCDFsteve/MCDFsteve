@@ -1,10 +1,10 @@
 {
  "repos": 49,
- "stars_total": 2808,
+ "stars_total": 2814,
  "stars": {
   "MCDFsteve/Amadeus-R": 35,
   "MCDFsteve/Boat": 0,
-  "MCDFsteve/Enji": 188,
+  "MCDFsteve/Enji": 192,
   "MCDFsteve/enji-plugins": 1,
   "MCDFsteve/evihcra-bern": 5,
   "MCDFsteve/flutter_steamworks": 2,
@@ -23,7 +23,7 @@
   "MCDFsteve/transition_fix": 2,
   "MCDFsteve/Word-docx-PNG-pdf-": 1,
   "MCDFsteve/Zero-s-Time": 2,
-  "AimesSoft/NipaPlay-Reload": 1940,
+  "AimesSoft/NipaPlay-Reload": 1941,
   "AimesSoft/SakiEngine": 71,
   "AimesSoft/NipaPlay-OfficialWebUrl": 2,
   "AimesSoft/homebrew-nipaplay-reload": 0,
@@ -35,7 +35,7 @@
   "AimesSoft/aimes-soft-site": 0,
   "AimesSoft/nipa-agent": 0,
   "AimesSoft/nipaserver": 1,
-  "AimesSoft/Bern": 39,
+  "AimesSoft/Bern": 40,
   "AimesSoft/erika-web-concepts": 2,
   "AimesSoft/liberika-swift": 0,
   "AimesSoft/flutter-cross-toolchain": 0,
@@ -53,13 +53,13 @@
   "AimesSoft/plugin-mirror": 0
  },
  "languages": {
-  "Rust": 64855735,
+  "Rust": 65355822,
   "Dart": 29427876,
-  "C++": 5869068,
-  "Swift": 3343572,
-  "JavaScript": 3320180,
-  "Python": 2047537,
-  "Kotlin": 1815655,
+  "C++": 5894302,
+  "Swift": 3501372,
+  "JavaScript": 3332937,
+  "Python": 2053847,
+  "Kotlin": 1825652,
   "C": 1387203,
   "Lean": 1034128,
   "PHP": 232928,
@@ -68,9 +68,9 @@
   "Svelte": 128155,
   "FLUX": 122049,
   "Ruby": 95594,
+  "QML": 59196,
   "Java": 56538,
   "Objective-C": 55938,
-  "QML": 53650,
   "Assembly": 22594,
   "LLVM": 20310,
   "TeX": 13875,
@@ -82,18 +82,9 @@
  },
  "since": "2020-09-20",
  "followers": 104,
- "contributions": 6061,
- "first_day": "2025-12-21",
+ "contributions": 6096,
+ "first_day": "2025-12-28",
  "weeks": [
-  [
-   6,
-   23,
-   16,
-   17,
-   1,
-   3,
-   5
-  ],
   [
    12,
    10,
@@ -560,7 +551,10 @@
    18,
    31,
    40,
-   20
+   38
+  ],
+  [
+   17
   ]
  ]
 }
